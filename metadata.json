@@ -1,0 +1,6 @@
+{
+  "name": "今晚順路煮",
+  "description": "專為台灣通勤族與小家庭設計的手機端 AI 晚餐小助手：拍照或口語盤點食材、檢索真實中文食譜、規劃下班順路採買路線，並打造個人私房菜單庫。",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
